@@ -1,0 +1,18 @@
+{
+    "cl_afk_title": "挂机警告",
+    "cl_afk_minutes": "你将在 %d 分钟后因挂机被踢出",
+    "cl_afk_seconds": "你将在 %d 秒后因挂机被踢出",
+    "cl_hideui": "开启/关闭所有界面（例如用于截图）",
+    "cl_wash": "洗漱",
+    "cl_drink": "喝水",
+    "sv_kick": "你因挂机被踢出",
+    "sv_test_your_webhook": "测试你的日志 Discord Webhook（仅限 God）",
+    "sv_test_webhook": "测试 Webhook",
+    "sv_webhook_successfully": "Webhook 设置成功",
+    "sv_print_drizzle": "距离风暴还有 30 分钟：毛毛雨",
+    "sv_print_shower": "距离风暴还有 15 分钟：阵雨",
+    "sv_print_rain": "距离风暴还有 10 分钟：雨",
+    "sv_print_thunderstorm": "距离风暴还有 5 分钟：雷暴",
+    "key_handsup": "举起双手",
+    "key_point": "指向"
+}
